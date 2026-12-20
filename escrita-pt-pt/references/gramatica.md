@@ -231,3 +231,54 @@ Terminações de *falar*: *falar, falares, falar, falarmos, falardes, falarem*.
 - **-inho/-inha** e **-zinho/-zinha** exprimem ideia de pequeno tamanho, afeição ou cortesia: «um bocadinho», «só um minutinho», «cafezinho». Em texto profissional, usar com moderação e evitar acumulações; *obrigadinho/a* pode soar condescendente conforme o contexto.
 - **-ito/-ita** e **-ote/-ota** ocorrem em registos coloquiais/regionais: *pequenito*, *rapazito*, *grandote*.
 - **Aumentativos:** *-ão* («um carrão»), *-aço* («um golaço»), *-ona*. Escolher apenas se o registo o pedir.
+
+## 12. Ordem da frase e clareza
+
+- Preferir a ordem direta (sujeito–predicado–complemento), o indicativo, a voz ativa e formas simples e afirmativas; evitar o abuso da passiva e de tempos compostos («Foram tomadas resoluções…» → «Resolveu-se…»).
+- Os demonstrativos *este*, *aquele*, *isto* e *aquilo* podem reduzir a clareza e favorecer a imprecisão; preferir a designação precisa.
+- Não iniciar o período por gerúndio nem por «porém», «contudo», «entretanto», «portanto» ou «pois» (exceto «mas»).
+
+## 13. Contração com «de»
+
+- Após locuções como «apesar de», «antes de» e «depois de», a preposição não se contrai com o artigo ou pronome que se segue: «apesar de o contrato exigir…», «depois de a chuva parar» (não «apesar do», «depois da»).
+- Evitar «a circunstância de» e «o facto de», que complicam a frase.
+
+## 14. Regências preposicionais frequentes
+
+| Construção | Exemplo/nota |
+| :--- | :--- |
+| apelar **a** sentimentos / apelar **para** uma instância | «Apelou à generosidade do amigo»; «decidiu apelar para o Supremo Tribunal». |
+| concordar **com** | «Concordo contigo». |
+| preferir **a** | Não «preferir do que». |
+| tentativa **de** / recusa **de** | Não «tentativa em», «recusa em». |
+| pensar / dizer / afirmar **que** | Regem «que», não «de que»: «Penso que…». |
+| informar alguém **de** alguma coisa / **de que** | «Informei-o de que chegava tarde». |
+| prevenir **de** / **contra** | «Preveniu-o do perigo». |
+| convencer **de** / **de que** | |
+| recusar-se **a** | |
+| reportar-se **a** | |
+| deparar-se **com** | |
+| avisar **de** / **para** / **contra** / **sobre** | |
+| aumentar **50 por cento** | Sem «em»: «os preços aumentaram 50 por cento». |
+| repetir a preposição | «os ministros do Trabalho e da Saúde». |
+
+## 15. Concordância verbal e pronominal
+
+- **Sujeito posposto:** o verbo concorda com o elemento mais próximo («Chegou tarde o professor e o aluno»).
+- **«ou… ou…»:** singular se as alternativas se excluem («Ou o pai ou o filho será nomeado»); plural se abarcam ambas. **«nem… nem…»:** plural.
+- **«mais de um»:** singular («Mais de um desistiu a meio»); **«cerca de», «mais de», «menos de»:** plural («Cerca de uma vintena quiseram continuar»).
+- **«um dos que»:** plural («um dos que mais contribuíram»).
+- **«quem»** refere-se a pessoas e pede verbo na 3.ª pessoa do singular; **«trata-se de»**, **«ninguém»** e **«tudo»** pedem verbo no singular.
+- **Impessoais no singular:** «Faz muitos anos», «poderá haver festas».
+
+## 16. Particípios, discurso indireto e flexão verbal
+
+- **Particípios duplos:** forma regular com «ter» e «haver» («tenho aceitado»); irregular com «ser», «estar» e «ficar» («é aceite», «ficou preso»).
+- **Discurso indireto:** com verbo introdutor no passado, aplicam-se as correspondências de tempos («Não vou» → «Disse que não ia»); em princípio, não se usa a 1.ª pessoa como sujeito.
+- **Flexão:** *intervir* conjuga-se como *vir* («interveio», não «interveu»); *requerer* é regular («requeri», «requereu»); verbos defetivos substituem-se por outros ou por perifrase («precaver-se» → «acautelar-se»).
+
+## 17. Concordância do adjetivo e plural de compostos
+
+- **Adjetivo anteposto:** concorda com o substantivo mais próximo («Leio boas revistas e jornais»).
+- **Cores com *claro* / *escuro*:** só o segundo elemento flexiona («uma mochila castanho-clara», «águas azul-escuras»); com segundo elemento de comparação, invariável («olhos verde-esmeralda», «capas cor-de-rosa»).
+- **Plural de compostos:** dois substantivos, ambos no plural, exceto quando o segundo especifica o primeiro («couves-flores», mas «escolas-modelo», «mapas-mundo»); verbo + substantivo, só o segundo («beija-flores», «porta-vozes»); ligados por preposição, só o primeiro («aves-do-paraíso», «pães-de-ló»); em **-ão**: *-ões*, *-ãos* ou *-ães* (*ações*, *cidadãos*, *alemães*, *órfãos*).

@@ -16,6 +16,7 @@ Aplicar estas convenções a texto corrente, interfaces e documentos, salvo indi
 - **Separador decimal:** vírgula — *3,14*, *0,5*, *2,75 m*.
 - **Separador de milhares:** espaço, recomendado pelo SI e por muitas normas editoriais (*1 250 000*), ou ponto na escrita corrente/financeira (*1.250.000*). Nunca vírgula. Escolher um critério e aplicá-lo consistentemente.
 - Números de quatro algarismos podem escrever-se sem separador (*2500*); os anos nunca levam separador (*2026*).
+- **Anos em pares:** com hífen e o segundo ano abreviado (*1989-90*, não *1989-1990*); os anos escrevem-se por extenso, sem ponto nem espaço (*1990*, não *90*).
 - Em texto corrente, uma preferência editorial frequente é escrever por extenso até dez, ou até cem em prosa formal; usar algarismos em medidas, moeda, datas e estatísticas. Não é uma regra ortográfica universal.
 - **Escala longa:**
 
@@ -40,6 +41,7 @@ Assim, «uma empresa avaliada em 3 mil milhões de dólares» não deve ser desc
 - **Percentagens:** **15 %**, com espaço, ou **15%**, forma também muito comum; escolher uma e manter consistência. Exemplo: «Uma subida de 2,5 %».
 - **Unidades métricas:** deixar espaço entre valor e unidade — *5 km*, *20 °C*, *1,5 l* ou *1,5 L*, *250 g*, *30 km/h*. Usar *quilómetro*, *quilograma (quilo)*, *litro*, *metro*, *centímetro* por extenso quando adequado.
 - Em publicação digital, pode usar-se espaço não separável entre o valor e o símbolo/unidade para evitar mudanças de linha indesejáveis.
+- **Conversão em texto corrente:** converter para o sistema métrico quando o texto usa outras unidades (*1 milha* ≈ *1,609 km*; *1 nó* = *1,852 km/h*; de °F para °C: subtrair 32, multiplicar por 5 e dividir por 9).
 
 ## 4. Datas e horas
 
@@ -89,6 +91,9 @@ Rua Augusta, n.º 25, 3.º Esq.
 
 Escrever a forma completa na primeira ocorrência quando a sigla possa ser desconhecida. Verificar a grafia oficial de organizações e nomes próprios; não inventar siglas.
 
+- **Forma das siglas:** maiúsculas e sem pontos (*CIP*, *PCP*); quando as letras não correspondem a todas as iniciais, só a inicial maiúscula (acrónimo: *Frelimo*, *Unicef*); a sigla não faz plural («as ONG», «os PALOP»); evitar siglas ambíguas com outras muito conhecidas.
+- **A sigla designa a instituição, não o titular do cargo:** «PR» designa a Presidência da República, não o Presidente; evitar «PM» — escrever «primeiro-ministro» por extenso.
+
 ## 7. Interfaces e títulos
 
 - Usar maiúscula apenas na primeira palavra e nos nomes próprios: *Iniciar sessão*, *Política de privacidade*, não maiúsculas em todas as palavras por influência do inglês.
@@ -106,3 +111,12 @@ Os exónimos e as grafias de topónimos estão em `references/ao90.md`. Não tra
 - **Primeira menção:** apresentar a designação completa antes da sigla quando o público puder desconhecer a entidade; não inventar siglas.
 - **Âncoras temporais:** explicitar o ano ou o marco temporal quando uma afirmação depender da atualidade (ex.: evitar «hoje» ou «atualmente» em peças que possam ser lidas fora de contexto).
 - **Números e escalas:** manter a escala longa europeia (*mil milhões*, *bilião*) e a consistência decimal em quadros e sumários.
+
+## 10. Citações, aposto e precisão (imprensa e ensaio)
+
+- **Aposto (cargo + nome):** vírgulas quando o titular é o único no cargo («O diretor-geral, X, não se pronunciou»); sem vírgula quando é um entre vários («A escritora Lídia Jorge ganhou um prémio»); exceção para figuras de notoriedade pública, dispensando as vírgulas.
+- **Citações:** transcrever literalmente entre aspas, cortando apenas repetições ou tiques orais irrelevantes; ideias genéricas vão em discurso indireto; usar «sic» com parcimónia e parênteses retos para inserções do autor; citação dentro de citação com plicas; a 1.ª pessoa só aparece em transcrição integral — em excerto integrado, usar discurso indireto («afirma que não se sentia mal», não «afirma que "não me sentia mal"»).
+- **Estrangeirismos e latinismos:** grafar entre aspas o estrangeirismo não aportuguesado e o latinismo («ex aequo»), preferindo o equivalente português quando exista; exceções consagradas dispensam aspas (*jazz*, *rock*, *pop*, *surf*).
+- **Precisão numérica:** evitar «cerca de» e «à volta de» — dar o valor exato ou um mínimo e máximo («mais de 980», não «cerca de mil»); acompanhar números distantes de um termo de comparação («o equivalente a 60 campos de futebol»).
+- **Pontuação:** nunca separar o sujeito do predicado por vírgula; depois de dois pontos, minúscula (exceto em discurso direto); reticências coladas à palavra; ponto de exclamação apenas em citação literal.
+- **Frases e parágrafos:** uma ideia por frase; parágrafos curtos, com no máximo duas ou três informações.

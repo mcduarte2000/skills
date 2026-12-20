@@ -353,6 +353,35 @@ Termos de café e bebidas, úteis apenas em textos com este domínio:
 | tax | taxa | imposto | *Taxa* = valor ou percentagem cobrada. |
 | push | puxar | empurrar | *Puxar* = exercer força para trazer algo para perto. |
 | at the end of the day | no final do dia | afinal de contas, no fundo | Conforme o sentido pretendido. |
+| to implement | implementar | aplicar, concretizar, executar | |
+| detail | detalhe | pormenor, minúcia | |
+| to debut | debutar | estrear-se | |
+| massive | massivo | maciço | |
+| nuance | nuance | matiz | |
+| budget | budget | orçamento | |
+| management | management | gestão | |
+| standard | standard | norma, padrão | |
+| tour | tournée | digressão | |
+| shopping center | shopping center | centro comercial | |
+| partnership | partnership | parceria | |
+| background | background | antecedentes, enquadramento | |
+| mass media | mass media | meios de comunicação social | |
+| — | ter lugar | realizar-se, ocorrer | |
+| — | deixar cair | desistir, abandonar | |
+| — | vir de + infinitivo | acabar de + infinitivo | |
+| — | direcionar | dirigir | |
+
+## Aportuguesamento de estrangeirismos
+
+- Preferir a forma aportuguesada: *avioneta*, *marioneta*, *equipa*, *controlo*, *défice* (não «avionete», «equipe», «controle», «deficit»).
+
+## Parónimos e homófonos
+
+Distinguir pares frequentemente trocados: *eminente* / *iminente*; *concerto* / *conserto*; *concertar* / *consertar*; *coser* / *cozer*; *conselho* / *concelho*; *despensa* / *dispensa*; *espiar* / *expiar*; *estático* / *extático*; *emersão* / *imersão*; *precursor* / *percursor*; *prescrever* / *proscrever*; *mandado* / *mandato*; *tenção* / *tensão*; *resvés* / *revés*; *xeque* / *cheque*; *decerto* / *de certo*; *demais* / *de mais*; *senão* / *se não*; *trás* / *traz*; *descriminar* / *discriminar*; *delatório* / *dilatório*; *previdente* / *providente*; *lance* / *lanço*; *cadente* / *candente*. Exemplo: «um perigo iminente» vs. «um professor eminente».
+
+## Verbos de elocução
+
+*Dizer*, *afirmar*, *declarar*, *referir*, *observar*, *acentuar* e *precisar* não são sinónimos: escolher conforme o matiz real da declaração.
 
 ## Gramática, tratamento e formato
 

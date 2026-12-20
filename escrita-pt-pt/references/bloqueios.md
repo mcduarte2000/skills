@@ -21,6 +21,9 @@ Aplicar esta lista na escrita, revisão, tradução e publicação externa. Salv
 | `ônibus` | `autocarro` | |
 | `celular` | `telemóvel` | |
 | `banheiro` | `casa de banho` | |
+| `drogado` | `toxicodependente` | Linguagem não estigmatizante. |
+| `vítima` (no sentido de morto) | `morto`; «o acidente foi fatal» | *Vítima* não é sinónimo de morto. |
+| `posicionamento` | `posição` | Preferência editorial em texto neutro. |
 
 ## Variantes que não devem ser bloqueadas automaticamente
 
@@ -46,3 +49,12 @@ Escolher uma forma preferida e manter consistência, sem proibir mecanicamente a
 - **Informação:** ocorrência que pode ser legítima e precisa de contexto.
 
 As verificações determinísticas são apenas de leitura e servem para triagem, não para decidir sozinhas a norma. Registar falsos positivos e não reescrever silenciosamente texto, código, citações ou identificadores.
+
+## Padrões de estilo a evitar (aviso editorial, não erro automático)
+
+Aplicar como **aviso** de revisão em textos de imprensa, ensaio e divulgação, salvo indicação em contrário do utilizador:
+
+- **Muletas e fórmulas gastas:** «como se sabe», «recorde-se», «registe-se», «saliente-se», «em última análise», «note-se que», «na medida em que», «por parte de», «no sentido de», «sendo que».
+- **Chavões:** «ilustre visitante», «numeroso público presente», «perda irreparável», «última morada», «acalorada discussão», «sexo forte» / «sexo fraco», «tenra idade», «mar de gente», «infausto acontecimento».
+- **Pleonasmos e redundâncias:** «ambos os dois», «consenso geral», «testemunha presencial», «sair para fora», «entrar para dentro», «subir para cima», «monopólio exclusivo», «principal protagonista», «breve alocução».
+- **Palavras vicárias:** «tal», «coisa», «isso», sobretudo na abertura do período; usar «ladrão» apenas de quem roubou de facto.
