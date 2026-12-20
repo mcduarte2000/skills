@@ -19,7 +19,10 @@ Regra base: usar sempre o termo consagrado em português europeu (AO90) quando e
 | cópia de segurança | *backup* | |
 | computador portátil | *notebook*, *laptop* | |
 | instalar | *install* | |
-| sítio web | *website*, *site* | *site* admissível em contexto informal/técnico |
+| definições | configurações | em menus e preferências de interfaces |
+| partilhar | compartilhar | |
+| iniciar sessão | logar, fazer login | acesso a contas e sistemas |
+| sítio web | *website*, *site* | fora de contexto técnico, usar *sítio web* ou *página*; *site* apenas em contexto técnico |
 | folha de cálculo | planilha | |
 | linha de comandos | *prompt*, terminal de comando | |
 | ligações (Internet) | conexões | |
@@ -45,6 +48,9 @@ Regra base: usar sempre o termo consagrado em português europeu (AO90) quando e
 | ténis | tênis | calçado desportivo em pt-PT; evitar ambiguidade com a modalidade |
 | talho | açougue | |
 | pastelaria, cafetaria | lanchonete | |
+| apanhar | pegar | preferir em transportes: apanhar o autocarro ou o comboio |
+| lavar a loiça | lavar a louça | *loiça* em pt-PT |
+| fazer anos | fazer aniversário | comemorar o aniversário |
 
 ## Trabalho, desporto e outros
 
@@ -62,6 +68,14 @@ Regra base: usar sempre o termo consagrado em português europeu (AO90) quando e
 | câmara municipal | prefeitura | |
 | presidente da câmara | prefeito | |
 | propinas | mensalidade | taxa universitária |
+
+## Finanças e consumo
+
+| Usar (pt-PT) | Evitar (pt-BR / estrangeirismos) | Notas de uso |
+| :--- | :--- | :--- |
+| fatura | nota fiscal | documento comercial; em pt-PT, *fatura* é a forma geral |
+| portagem | pedágio | portagens em autoestradas |
+| talão | cupom fiscal | talão de compra ou recibo |
 
 ## Falsos amigos entre variantes
 

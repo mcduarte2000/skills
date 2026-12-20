@@ -39,7 +39,7 @@ Produzir sempre português europeu conforme o Acordo Ortográfico de 1990 (AO90)
 
    - Formal / institucional: **o senhor / a senhora** (ou 3.ª pessoa sem pronome explícito). Evitar **você** em textos formais ou de atendimento em Portugal.
 
-   - **Coesão de pessoa e modo:** Manter a mesma pessoa gramatical e o mesmo modo verbal (imperativo, conjuntivo ou indicativo) em todos os títulos, listas numeradas, guias práticos e blocos dirigidos a perfis específicos (ex.: não misturar *Prefira* com *adapte/assuma* sem critério explícito).
+   - **Coesão de pessoa e modo:** Exigir a mesma pessoa gramatical e o mesmo modo verbal (imperativo, conjuntivo ou indicativo) entre títulos, subtítulos, listas numeradas, guias práticos e blocos dirigidos a perfis específicos; não misturar *Prefira* com *adapte/assuma* sem critério explícito.
 
    - Correspondência formal: *"Exmo. Sr."*, *"Com os melhores cumprimentos"*, *"Melhores cumprimentos"*, *"Atenciosamente"*.
 
@@ -57,9 +57,9 @@ Produzir sempre português europeu conforme o Acordo Ortográfico de 1990 (AO90)
 
    - Se as ferramentas de consulta/pesquisa não estiverem disponíveis, assinalar explicitamente o ponto incerto em vez de inventar norma.
 
-## Passagem obrigatória de revisão (antes de devolver o texto)
+## Revisão mecânica obrigatória (antes de devolver o texto)
 
-Executar uma verificação final em 5 pontos antes de responder:
+Executar sempre esta verificação mecânica em 5 pontos antes de devolver o texto:
 
 1. **Gralhas e formas inventadas:** confirmar que não existem palavras mal grafadas ou neologismos acidentais (ex.: *frioidez*, *deste idade*).
 
@@ -70,6 +70,16 @@ Executar uma verificação final em 5 pontos antes de responder:
 4. **Siglas e nomes próprios:** confirmar grafia e consistência de siglas/organizações (não deixar siglas truncadas ou inventadas sem nota).
 
 5. **Repetição imediata e precisão terminológica:** evitar repetir o mesmo substantivo ou sintagma nominal na mesma frase ou em frases contíguas (incluindo blocos dirigidos a outro destinatário, como *"a parceira ... da parceira"*), substituindo por pronome, elipse ou sinónimo adequado; ao corrigir estrangeirismos ou calques, não substituir um termo técnico preciso por outro vago se existir equivalente exato (ex.: manter *preliminares* em contexto clínico/sexual em vez de reduzir a *carícias*).
+
+## Zonas de risco e bloqueio
+
+- Estender a revisão mecânica a títulos, subtítulos, notas, legendas, referências e linhas de `Fontes`, não apenas ao corpo principal.
+- Consultar `references/bloqueios.md` para termos e padrões proibidos ou a traduzir; aplicar as substituições salvo citação literal ou nome oficial e sinalizar misturas de línguas ou alfabetos fora do contexto.
+
+## Referências e datas
+
+- Antes de publicação externa, sinalizar ou limpar identificadores internos (ex.: `doclib://`) para não os incluir no texto publicado.
+- Validar referências temporais face à data atual, incluindo expressões como *hoje*, *ontem*, *na semana passada* e prazos; tornar explícitas ou corrigir referências ambíguas ou desatualizadas.
 
 ## Fluxo de trabalho
 
@@ -84,3 +94,5 @@ Executar uma verificação final em 5 pontos antes de responder:
 - `references/vocabulario.md` — equivalências `pt-BR` / `pt-PT`, falsos amigos e termos de TI/negócio.
 
 - `references/ao90.md` — resumo operacional de acentuação, hífen e consoantes mudas.
+
+- `references/bloqueios.md` — termos e padrões proibidos ou a traduzir, substituições e deteção de misturas de línguas ou alfabetos.
