@@ -219,3 +219,10 @@ Estas descrições são aproximadas e não substituem validação local para TTS
 - **Música:** *fado* (tradições de Lisboa e Coimbra) e *saudade*.
 - **Literatura:** Camões, Fernando Pessoa e os heterónimos, Eça de Queirós, José Saramago (Nobel de Literatura de 1998) e Sophia de Mello Breyner Andresen.
 - **Vida administrativa:** NIF, Cartão de Cidadão, Multibanco, MB WAY, SNS, Autoridade Tributária e junta de freguesia.
+
+## 12. Neutralidade, atribuição e rigor editorial
+
+- **Facto e opinião:** distinguir claramente dados verificados, interpretações de especialistas e juízos de valor; evitar adjetivação inflacionada em texto noticioso.
+- **Atribuição explícita:** indicar quem afirma, quando e em que contexto, sobretudo em temas sensíveis, disputados ou de saúde/política.
+- **Linguagem não estigmatizante:** evitar rótulos que reduzam pessoas a condições clínicas, idades, crenças ou origens; manter coerência de género gramatical e de autoria.
+- **Resíduos de origem:** rever sempre títulos, notas, rodapés e linhas de «Fontes» para remover identificadores internos (`doclib://`) ou nomes de instituições noutra língua.

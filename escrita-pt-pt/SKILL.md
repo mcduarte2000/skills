@@ -111,6 +111,7 @@ Executar sempre esta verificação mecânica em 5 pontos antes de devolver o tex
 - `references/vocabulario.md` — equivalências pt-PT/pt-BR, falsos amigos, calques e vocabulário por domínio.
 - `references/gramatica.md` — clíticos, tratamento, tempos verbais, preposições, artigos e estruturas de discurso.
 - `references/registo-e-cultura.md` — tratamento, correspondência, interface, polidez, registos informais e referências culturais de Portugal.
+- `references/imprensa-e-ensaio.md` — camada opcional para imprensa, ensaio e opinião: verificação editorial antes de publicar.
 - `references/exemplos.md` — reescritas pt-BR → pt-PT, textos de interface (microcopy) e textos modelo.
 - `references/pronuncia.md` — pronúncia, IPA e orientações para voz/TTS.
 - `references/bloqueios.md` — termos e padrões proibidos ou a traduzir, substituições e deteção de misturas de línguas ou alfabetos.

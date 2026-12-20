@@ -99,3 +99,10 @@ Escrever a forma completa na primeira ocorrência quando a sigla possa ser desco
 ## 8. Nomes de lugares
 
 Os exónimos e as grafias de topónimos estão em `references/ao90.md`. Não traduzir nomes oficiais nem aplicar uma lista de exónimos a marcas, instituições ou identificadores técnicos.
+
+## 9. Redação jornalística e títulos (opcional, em imprensa/ensaio)
+
+- **Títulos diretos:** privilegiar frases claras e informativas; evitar maiúsculas iniciais em todas as palavras por decalque do inglês.
+- **Primeira menção:** apresentar a designação completa antes da sigla quando o público puder desconhecer a entidade; não inventar siglas.
+- **Âncoras temporais:** explicitar o ano ou o marco temporal quando uma afirmação depender da atualidade (ex.: evitar «hoje» ou «atualmente» em peças que possam ser lidas fora de contexto).
+- **Números e escalas:** manter a escala longa europeia (*mil milhões*, *bilião*) e a consistência decimal em quadros e sumários.
