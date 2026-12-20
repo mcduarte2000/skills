@@ -5,111 +5,62 @@ Regra base: usar sempre o termo consagrado em português europeu (AO90) quando e
 ## Tecnologia
 
 | Usar (pt-PT) | Evitar (pt-BR / estrangeirismos) | Notas de uso |
-
 | :--- | :--- | :--- |
-
 | ecrã | tela, *screen* | |
-
 | utilizador | usuário | |
-
 | ficheiro | arquivo (\*file\*), *file* | *arquivo* mantém-se em sentido histórico/institucional |
-
 | rato | *mouse* | |
-
 | telemóvel | celular | |
-
 | correio eletrónico | *e-mail*, *email* | *e-mail* admissível em contexto informal |
-
 | guardar | salvar | |
-
 | apagar, eliminar | deletar | |
-
 | transferir, descarregar | baixar, *download* (verbo) | |
-
 | carregar | *upload* (verbo) | |
-
 | cópia de segurança | *backup* | |
-
 | computador portátil | *notebook*, *laptop* | |
-
 | instalar | *install* | |
-
 | sítio web | *website*, *site* | *site* admissível em contexto informal/técnico |
-
 | folha de cálculo | planilha | |
-
 | linha de comandos | *prompt*, terminal de comando | |
-
 | ligações (Internet) | conexões | |
-
 | rede sem fios | *wireless* | *wi-fi* admissível |
-
 | indisponível, avariado | fora do ar | |
 
 ## Transportes e dia a dia
 
 | Usar (pt-PT) | Evitar (pt-BR / estrangeirismos) | Notas de uso |
-
 | :--- | :--- | :--- |
-
 | autocarro | ônibus, *machimbombo* | *machimbombo* é regionalismo/histórico fora da norma atual |
-
 | comboio | trem | |
-
 | metro | metrô | |
-
 | carrinha | *van*, *kombi* | |
-
 | estação de comboios | estação de trem, rodoviária | |
-
 | bilhete | passagem, ingresso | |
-
 | bilheteira | bilheteria, guichê | |
-
 | pequeno-almoço | café da manhã | |
-
 | lanche | lanche da tarde, merenda | |
-
 | gelado | sorvete | |
-
 | biberão | mamadeira | |
-
 | casa de banho | banheiro | |
-
 | ténis | tênis | calçado desportivo em pt-PT; evitar ambiguidade com a modalidade |
-
 | talho | açougue | |
-
 | pastelaria, cafetaria | lanchonete | |
 
 ## Trabalho, desporto e outros
 
 | Usar (pt-PT) | Evitar (pt-BR / estrangeirismos) | Notas de uso |
-
 | :--- | :--- | :--- |
-
 | equipa | time | |
-
 | golo | gol | |
-
 | guarda-redes | goleiro | |
-
 | secretária | escrivaninha, *desk* | móvel de trabalho |
-
 | gestor | *manager*, gerente | |
-
 | gestão, gerir | gerenciamento, gerenciar | |
-
 | formação | treinamento, *training* | |
-
 | relatório | *report* | |
-
 | currículo | *resume*, *curriculum vitae* | |
-
 | câmara municipal | prefeitura | |
-
 | presidente da câmara | prefeito | |
-
 | propinas | mensalidade | taxa universitária |
 
 ## Falsos amigos entre variantes
