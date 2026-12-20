@@ -69,6 +69,14 @@ Dentro deste âmbito, produzir português europeu conforme o AO90 ao escrever, r
 
    - Registar a decisão, a fonte e as limitações em `references/decisoes-editoriais.md`. Distinguir norma documentada de preferência editorial da casa. Se as ferramentas de consulta não estiverem disponíveis, assinalar explicitamente o ponto incerto em vez de inventar norma.
 
+## Controlo preventivo em geração de raiz
+
+Quando o texto for escrito de raiz (e não revisto a partir de um original fornecido), aplicar controlos preventivos, de âmbito geral, para não gerar erros que a revisão teria depois de detetar:
+
+1. **Antes de escrever:** identificar o domínio, o registo e os termos técnicos previstos no texto; sempre que houver dúvida sobre a existência, a grafia ou o sentido de uma palavra, verificá-la antes de a usar (fontes do ponto 8 das regras essenciais), em vez de a formar por analogia ou de a importar de outra língua.
+2. **Durante a escrita:** usar apenas palavras portuguesas existentes nos sintagmas nominais do discurso comum; termos de outras línguas apenas como nomes próprios, títulos de obras citados (em itálico) ou identificadores técnicos justificados — nunca como substantivos ou adjetivos soltos no discurso.
+3. **Depois de redigir e antes da revisão mecânica:** fazer um passe de varrimento lexical, relendo o texto palavra por palavra e confirmando que cada substantivo, adjetivo e verbo é uma forma portuguesa existente e bem grafada; corrigir neste passe as formas inventadas por analogia, as deformações de palavras existentes e as palavras de outras línguas soltas no discurso, e só depois aplicar a revisão mecânica de 5 pontos.
+
 ## Revisão mecânica obrigatória (antes de devolver o texto)
 
 Executar sempre esta verificação mecânica em 5 pontos antes de devolver o texto:
@@ -83,9 +91,25 @@ Executar sempre esta verificação mecânica em 5 pontos antes de devolver o tex
 
 5. **Repetição imediata e precisão terminológica:** detetar a repetição imediata do mesmo substantivo ou sintagma nominal na mesma frase ou em frases contíguas (incluindo blocos dirigidos a outro destinatário, como *"a parceira ... da parceira"*) e, quando for redundância acidental, substituir por pronome, elipse ou sinónimo adecuado, sem alterar repetição deliberada; ao corrigir estrangeirismos ou calques, não substituir um termo técnico preciso por outro vago se existir equivalente exato (ex.: manter *preliminares* em contexto clínico/sexual em vez de reduzir a *carícias*).
 
+A verificação incide explicitamente sobre títulos, subtítulos, listas, notas, rodapés e linhas de «Fontes», e não apenas sobre o corpo do texto. Verificar ainda:
+
+a) **Sufixos e erros tipográficos de outras línguas:** detetar terminações estranhas ao português, como o espanhol `-ción` em vez de `-ção` (*fundación*, *implantación*), e sufixos `-ção`/`-ões` mal formados;
+b) **Repetição lexical nas zonas de risco:** aplicar o ponto 5 a títulos, listas, notas e linhas de «Fontes» — repetição imediata ou proximidade excessiva do mesmo sintagma em frases ou parágrafos contíguos;
+c) **Maiúsculas consistentes:** aplicar o mesmo critério de maiúsculas em subtítulos e no corpo (ex.: *Estado e as Igrejas* num subtítulo vs. *estado e as igrejas* no corpo é inconsistência a corrigir);
+d) **Âncoras temporais:** detetar referências desfasadas face à data de publicação ou de auditoria (ex.: «Em 2025, a associação continua…» sem enquadramento retrospetivo, quando o texto é lido depois desse ano) e tornar explícito o marco temporal ou reformular;
+e) **Identificadores internos:** remover ou sinalizar identificadores como `doclib://` antes de exportação ou publicação externa;
+f) **Regências, artigos e género/autoria:** verificar as preposições exigidas pelas regências, os artigos definidos em siglas e entidades quando aplicável, e a coerência de género e de autoria em enumerações — confirmar o género de cada coautor, sem assumir o plural por defeito.
+g) **Plurais irregulares e consistência interna:** verificar plurais oscilantes e a consistência do mesmo plural em todo o texto (ex.: `lancil` faz plural `lancis`, não `lanceis` — fonte: Priberam; `cônsul` → `cônsules`); variantes documentadas (ex.: `caracteres`/`carateres`) não são erro, mas devem manter-se consistentes no mesmo texto;
+h) **Semântica espacial em metáforas e adjetivos de dimensão:** em metáforas de redistribuição do espaço (ex.: ganhar espaço ao estacionamento), preferir adjetivos de largura (`passeios mais longos` → `mais largos`/`mais amplos`), pois `longo` descreve extensão e não largura;
+i) **Calques sintáticos menos naturais:** sinalizar como **Aviso** construções pouco idiomáticas em pt-PT neutro (ex.: `continuar excludente` → preferir `continuar a excluir` ou `de exclusão`), sem criar bloqueios cegos — triagem de contexto antes de corrigir.
+
+**Transição de registo:** declarar explicitamente a mudança de registo entre secções expositivas e guias práticos ou blocos dirigidos a perfis específicos (ex.: 3.ª pessoa cortês vs. tratamento impessoal); desvios de tom entre secções classificam-se como **Aviso editorial**, não como erro automático.
+
+**Pré-publicação em geração de raiz:** marcar explicitamente como **Não verificado** todos os números, dotações, metas e datas históricas não confirmados por fonte primária no contexto da tarefa (ex.: valores orçamentais, variações tarifárias), na entrega ou no relatório de auditoria.
+
 ## Zonas de risco e bloqueio
 
-- Estender a revisão mecânica a títulos, subtítulos, notas, legendas, referências e linhas de `Fontes`, não apenas ao corpo principal.
+- Aplicar a lista de verificações explícitas da secção de revisão mecânica a títulos, subtítulos, notas, legendas, referências e linhas de `Fontes`, não apenas ao corpo principal.
 - Consultar `references/bloqueios.md` para termos e padrões proibidos ou a traduzir; aplicar as substituições salvo citação literal, nome oficial, código, identificador técnico ou contexto bilingue justificado e sinalizar misturas de línguas ou alfabetos fora do contexto.
 - Não classificar como mistura injustificada os termos ingleses de colunas de dicionários bilingues, citações literais, nomes oficiais, código, identificadores técnicos ou exemplos de voz/SSML.
 

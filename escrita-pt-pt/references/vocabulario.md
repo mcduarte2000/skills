@@ -383,6 +383,15 @@ Distinguir pares frequentemente trocados: *eminente* / *iminente*; *concerto* / 
 
 *Dizer*, *afirmar*, *declarar*, *referir*, *observar*, *acentuar* e *precisar* não são sinónimos: escolher conforme o matiz real da declaração.
 
+## Formas de alto erro
+
+| Forma a evitar | Forma preferida | Severidade e nota |
+| :--- | :--- | :--- |
+| `lanceis` (plural de `lancil`) | `lancis` | **Erro** — gralha evidente; Priberam, entrada de `lancil`: «Plural: lancis» (consultado em 2026-12-20). Exigir também consistência do plural em todo o texto. |
+| `continuar excludente` | `continuar a excluir` / `de exclusão` | **Aviso** — construção menos natural em pt-PT neutro; preferência editorial, não bloqueio. `excludente` como adjetivo é válido noutros contextos. |
+
+Plurais oscilantes a vigiar: `cônsul` → `cônsules`; `caráter` → `caracteres`/`carateres` (ambas admitidas — manter consistência, sem proibir variantes documentadas).
+
 ## Gramática, tratamento e formato
 
 - Clíticos, tempos, preposições e artigos: ver `references/gramatica.md`.

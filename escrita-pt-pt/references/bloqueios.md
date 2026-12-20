@@ -32,6 +32,7 @@ As preferências e listas de outras fontes não relaxam os bloqueios acima, mas 
 - `louça` (variante de `loiça`), `caraterística` (variante documentada; preferência da casa: `característica`) e `setorial`/`setor` (variantes; preferência editorial atual: `sectorial`/`sector`);
 - `digitar`, `consertar`, `colocar`, `ok` e `por favor`, cujo uso correto depende do contexto e do registo;
 - duplas grafias admitidas em `references/ao90.md` e decisões documentadas em `references/decisoes-editoriais.md`.
+- preferências jornalísticas e da camada editorial opcional (`references/imprensa-e-ensaio.md`): tratar como **Aviso editorial**, nunca como bloqueio automático, até validação manual (ver `references/decisoes-editoriais.md`).
 
 Escolher uma forma preferida e manter consistência, sem proibir mecanicamente a variante.
 
@@ -49,6 +50,7 @@ Escolher uma forma preferida e manter consistência, sem proibir mecanicamente a
 - **Informação:** ocorrência que pode ser legítima e precisa de contexto.
 
 As verificações determinísticas são apenas de leitura e servem para triagem, não para decidir sozinhas a norma. Registar falsos positivos e não reescrever silenciosamente texto, código, citações ou identificadores.
+- **Triagem em texto gerado de raiz:** antes de devolver texto gerado de raiz, distinguir falhas de norma ou de consistência interna (**Erro**) de avisos factuais — números, dotações, metas e datas não confirmados por fonte primária (**Não verificado**); nunca proibir automaticamente variantes documentadas nem preferências editoriais (**Aviso**).
 
 ## Padrões de estilo a evitar (aviso editorial, não erro automático)
 

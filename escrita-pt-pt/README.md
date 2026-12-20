@@ -27,7 +27,7 @@ Antes de devolver o texto, executar a revisão mecânica de cinco pontos definid
 - `references/exemplos.md` — reescritas, textos de interface e textos modelo.
 - `references/pronuncia.md` — aproximação de Lisboa, IPA e orientações para voz/TTS.
 - `references/bloqueios.md` — termos a traduzir, exceções, severidades e falsos positivos.
-- `references/decisoes-editoriais.md` — fontes, preferências, variantes aceites e pontos **Not verified**.
+- `references/decisoes-editoriais.md` — fontes, preferências, variantes aceites e pontos **Não verificado**.
 - `references/TERCEIROS.md` — atribuição, adaptações e licenças MIT dos projetos de origem.
 
 ## Atribuição e licença

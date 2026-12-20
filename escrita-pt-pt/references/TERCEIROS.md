@@ -9,7 +9,7 @@ Este skill integra conteúdo traduzido e adaptado de um projeto MIT e adotou met
 - **Referências de origem:** `https://github.com/sirj0k3r/european-portuguese-skill/tree/main/skills/european-portuguese/references`.
 - **Licença de origem:** MIT, Copyright (c) 2026 European Portuguese Skill contributors; texto completo abaixo.
 - **Utilização:** tradução para pt-PT, deduplicação e fusão de conteúdo em `SKILL.md`, `ao90.md`, `vocabulario.md`, `gramatica.md`, `formatacao.md`, `registo-e-cultura.md`, `exemplos.md` e `pronuncia.md`.
-- **Alterações:** correção com fontes primárias; âmbito restrito a Portugal; remoção ou contextualização de generalizações não validadas; manutenção dos bloqueios e preferências da casa; registo de pontos **Not verified** em `decisoes-editoriais.md`. O texto adaptado pode, portanto, diferir da fonte.
+- **Alterações:** correção com fontes primárias; âmbito restrito a Portugal; remoção ou contextualização de generalizações não validadas; manutenção dos bloqueios e preferências da casa; registo de pontos **Não verificado** em `decisoes-editoriais.md`. O texto adaptado pode, portanto, diferir da fonte.
 
 ## Localazy
 
@@ -21,12 +21,17 @@ Este skill integra conteúdo traduzido e adaptado de um projeto MIT e adotou met
   - `https://github.com/localazy/skills/tree/main/skills/i18n-lint-catalogs`;
   - `https://github.com/localazy/skills/tree/main/skills/i18n-scan-patterns`.
 - **Licença de origem:** MIT, Copyright (c) 2026 Localazy s.r.o.; texto completo abaixo.
-- **Utilização:** apenas metodologia adaptada para `SKILL.md` e `decisoes-editoriais.md`: folha de estilo baseada em evidências, glossário/decisões com aprovação humana, verificações determinísticas apenas de leitura, severidades, triagem de falsos positivos, limites declarados e relatório de pontos **Not verified**.
+- **Utilização:** apenas metodologia adaptada para `SKILL.md` e `decisoes-editoriais.md`: folha de estilo baseada em evidências, glossário/decisões com aprovação humana, verificações determinísticas apenas de leitura, severidades, triagem de falsos positivos, limites declarados e relatório de pontos **Não verificado**.
 - **Não importado:** scripts, API Localazy, catálogos, configurações, regras ICU/plurais, externalização de cadeias de texto, credenciais ou fluxos de publicação. Nenhum código-fonte Localazy foi copiado.
 
 ## Fontes linguísticas
 
 As fontes primárias e de referência consultadas em **2026-12-20 (UTC)** — DGE, Ciberdúvidas, Priberam, Infopédia e Dicionário da Academia das Ciências de Lisboa — estão identificadas com URL e limitações em `references/decisoes-editoriais.md`. As hiperligações servem para atribuição e verificação; não implicam endosso dessas instituições.
+
+## Consultas conceptuais sem licença aberta reivindicada
+
+- **Livro de Estilo do Público** (`https://static.publico.pt/nos/livro_estilo/`), consultado em 2026-12-20: serviu apenas para identificar lacunas de estilo editorial (léxico judicial, muletas, pleonasmos, regências, neutralidade e atribuição). Nenhuma regra, excerto, lista ou tabela foi copiada literalmente; todos os enunciados do skill são reformulações originais. **Nenhuma licença aberta é reivindicada** sobre este material e a fonte não está registada como referência normativa em `decisoes-editoriais.md` (decisão do utilizador). Não foram consultados nem copiados conteúdos da Lusa ou de outros manuais de estilo.
+- **Guia rápido da DGE** (detalhe em `decisoes-editoriais.md`): a tabela de 252 pares «forma nova/forma antiga» importada para `references/ao90.md` reproduz dados factuais (grafias de palavras) de um documento oficial da Direção-Geral da Educação; proveniência e limitações de leitura registadas em `decisoes-editoriais.md`.
 
 ## Licença MIT — European Portuguese Skill contributors
 

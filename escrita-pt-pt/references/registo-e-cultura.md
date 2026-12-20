@@ -225,4 +225,5 @@ Estas descrições são aproximadas e não substituem validação local para TTS
 - **Facto e opinião:** distinguir claramente dados verificados, interpretações de especialistas e juízos de valor; evitar adjetivação inflacionada em texto noticioso.
 - **Atribuição explícita:** indicar quem afirma, quando e em que contexto, sobretudo em temas sensíveis, disputados ou de saúde/política.
 - **Linguagem não estigmatizante:** evitar rótulos que reduzam pessoas a condições clínicas, idades, crenças ou origens; manter coerência de género gramatical e de autoria.
+- **Género e autoria em enumerações (aviso editorial):** verificar o género e a autoria de cada pessoa referida antes de usar o plural; não assumir o feminino — nem o masculino — plural por defeito em enumerações de autores ou coautores. Em caso de dúvida, preferir formas nominais (ex.: «a investigação de Nagoski e de Basson») a um plural assumido.
 - **Resíduos de origem:** rever sempre títulos, notas, rodapés e linhas de «Fontes» para remover identificadores internos (`doclib://`) ou nomes de instituições noutra língua.

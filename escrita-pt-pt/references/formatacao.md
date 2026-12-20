@@ -11,6 +11,7 @@ Aplicar estas convenções a texto corrente, interfaces e documentos, salvo indi
 - Ordenais abreviados e abreviaturas como *n.º*, *1.º* e *p. ex.* mantêm os pontos previstos na abreviação. As unidades do SI escrevem-se sem ponto final: *km*, *kg*, *g*.
 - Revisar títulos, notas, legendas, referências e linhas de «Fontes» com os mesmos critérios do corpo do texto.
 - **Vírgula (fonte: VOP/ACL, prontuário «Vírgula»):** o verbo e os seus complementos nunca se separam por vírgula; o gerúndio e o particípio independentes separam-se da oração seguinte por vírgula, mas o gerúndio dependente nunca é precedido de vírgula; o vocativo é sempre seguido de vírgula, mesmo a meio da frase; não usar vírgula antes de «que» restritivo, usando-a antes de «que» explicativo; «quem» com preposição (*a quem*, *em que*, *a que*) é precedido de vírgula; frases iniciadas por «mas» não levam vírgula a seguir; partículas como «aliás», «contudo», «enfim», «isto é», «pois», «por exemplo», «por favor», «porém», «talvez» e «todavia» separam-se por vírgulas.
+- **Títulos de obras, programas, iniciativas e documentos:** aplicar um critério de destaque uniforme em todo o texto — itálico no corpo e nas referências (*Come As You Are*; *Fit for 55*) ou, por critério explícito do projeto, maiúsculas ou aspas — sem misturar critérios; em texto simples ou markdown sem itálico, usar aspas. Preferência editorial de formatação, não regra ortográfica do AO90 (a norma de maiúsculas em títulos de obras está em `references/ao90.md`). O espaço em percentagens e em moeda (15 %, 12,50 €) mantém-se apenas como preferência editorial coerente, não como norma.
 
 ## 2. Números
 
@@ -124,6 +125,7 @@ Os exónimos e as grafias de topónimos estão em `references/ao90.md`. Não tra
 
 ## 9. Redação jornalística e títulos (opcional, em imprensa/ensaio)
 
+- **Abertura direta:** abrir pelo essencial (o quê, quem, quando, onde, como e porquê), sem rodeios nem promessas vazias; evitar aberturas em negativa, dúvida, interrogação ou gerúndio (desenvolvimento em `references/imprensa-e-ensaio.md`).
 - **Títulos diretos:** privilegiar frases claras e informativas; evitar maiúsculas iniciais em todas as palavras por decalque do inglês.
 - **Primeira menção:** apresentar a designação completa antes da sigla quando o público puder desconhecer a entidade; não inventar siglas.
 - **Âncoras temporais:** explicitar o ano ou o marco temporal quando uma afirmação depender da atualidade (ex.: evitar «hoje» ou «atualmente» em peças que possam ser lidas fora de contexto).
