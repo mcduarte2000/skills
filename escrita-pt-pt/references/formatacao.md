@@ -65,7 +65,7 @@ Rua Augusta, n.º 25, 3.º Esq.
 1100-048 Lisboa
 ```
 
-- Abreviaturas comuns: *Esq.* (esquerdo), *Dto.* (direito), *Frt.* (frente), *r/c* (rés-do-chão), *Av.* (avenida), *Pç.* (praça), *Lg.* (largo), *Tv.* (travessa), *Cç.* (calçada).
+- Abreviaturas comuns: *Esq.* (esquerdo), *Dto.* (direito), *Frt.* (frente), *r/c* (rés do chão), *Av.* (avenida), *Pç.* (praça), *Lg.* (largo), *Tv.* (travessa), *Cç.* (calçada).
 
 ## 6. Siglas, abreviaturas e títulos
 

@@ -33,6 +33,7 @@ Folha de estilo baseada em evidências, adaptada do método Localazy: cada regra
 | Vírgula | regras do prontuário da VOP | liberdade de emprego dentro das recomendações | VOP/ACL, prontuário «Vírgula». | Verificado |
 | Abreviaturas | ponto final, sobrescrito, plural com `s` ou duplicação | siglas não fazem plural; latinas sem itálico | VOP/ACL, «Abreviaturas». | Verificado |
 | Hífen (casos DGE) | regras sistematizadas do *Guia rápido* | casos não sistematizados: consultar o VOP | DGE, *Guia rápido para a aplicação da nova ortografia*. | Verificado |
+| Tabela de formas alteradas (DGE) | importar como referência de consulta em `ao90.md` (252 pares) | a coluna «forma antiga» serve só para reconhecimento de grafias pré-AO90 | DGE, *Guia rápido* (via cópia; ver limitação na fonte); «rés do chão» sem hífen confirmado no Priberam; gralha da tabela («peremtório») corrigida para «perentório» com base no corpo do guia. | Verificado, com nota |
 
 ## Fontes primárias e de referência consultadas
 
@@ -52,7 +53,7 @@ Folha de estilo baseada em evidências, adaptada do método Localazy: cada regra
 - VOP/ACL (Vocabulário Ortográfico da Língua Portuguesa, Academia das Ciências de Lisboa), prontuário «Maiúsculas e minúsculas» (Base XIX): `https://vocabulario.acad-ciencias.pt/index.php/ortografia/prontuario/maiusculas`.
 - VOP/ACL, prontuário «Vírgula»: `https://vocabulario.acad-ciencias.pt/index.php/ortografia/prontuario/virgula`.
 - VOP/ACL, «Abreviaturas»: `https://vocabulario.acad-ciencias.pt/index.php/geral/abreviaturas`.
-- DGE, *Guia rápido para a aplicação da nova ortografia*: `https://www.dge.mec.pt/sites/default/files/Curriculo/Acordo_Ortografico/documentos/guia_rapido_para_aplicacao_nova_ortografia_0.pdf`. **Limitação:** a camada de texto do PDF no sítio da DGE está corrompida (codificação de fonte inválida; três extratores e um conector web falharam); o conteúdo foi lido numa cópia do mesmo guia alojada em `http://moodle.aeob.edu.pt/pluginfile.php/765/mod_glossary/attachment/1/Guiarapidoacordoortografico.pdf` (16 páginas). Recomenda-se confirmação visual no PDF original da DGE.
+- DGE, *Guia rápido para a aplicação da nova ortografia*: `https://www.dge.mec.pt/sites/default/files/Curriculo/Acordo_Ortografico/documentos/guia_rapido_para_aplicacao_nova_ortografia_0.pdf`. **Limitação:** a camada de texto do PDF no sítio da DGE está corrompida (codificação de fonte inválida; três extratores e um conector web falharam); o conteúdo foi lido numa cópia do mesmo guia alojada em `http://moodle.aeob.edu.pt/pluginfile.php/765/mod_glossary/attachment/1/Guiarapidoacordoortografico.pdf` (16 páginas). Recomenda-se confirmação visual no PDF original da DGE; a tabela de consulta rápida (252 pares forma nova/forma antiga) foi importada para `references/ao90.md` a partir da cópia lida.
 
 Nem todo o conteúdo das páginas foi extraído integralmente; quando a confirmação se limita a um resultado de pesquisa ou a uma entrada, a decisão correspondente está marcada como parcial ou **Not verified**. As fontes dos projetos importados e as licenças estão em `references/TERCEIROS.md`.
 

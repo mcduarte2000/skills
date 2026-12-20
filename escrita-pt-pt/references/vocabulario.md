@@ -120,7 +120,7 @@ Em interfaces, usar infinitivo nos botões (*Guardar*, *Cancelar*, *Iniciar sess
 | tacho, panela | — | |
 | apartamento; T2 para tipologia | — | T0/T1/T2/T3 indicam tipologia de apartamentos; V2/V3, de moradias. |
 | andar | — | «Moro no 3.º andar». |
-| rés-do-chão, r/c | térreo | |
+| rés do chão, r/c | térreo | |
 | cave | porão, subsolo | |
 | secretária | escrivaninha, *desk* | Móvel de trabalho. |
 | estore | persiana | |
