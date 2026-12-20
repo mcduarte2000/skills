@@ -29,6 +29,10 @@ Folha de estilo baseada em evidências, adaptada do método Localazy: cada regra
 | Gírias, idiomas e variação regional | usar só no registo/contexto adequado | Não generalizar traços a pessoas ou todo o país | Conteúdo adaptado do projeto externo; validação local e sociolinguística não efetuada. | **Not verified** |
 | Exónimos, abreviaturas e códigos postais | consultar fonte oficial antes de publicação | Não aplicar listas mecanicamente a marcas/nomes oficiais | As tabelas vêm em parte do projeto externo e não foram verificadas item a item. | **Not verified** item a item |
 | Método de verificação | evidências, severidades, triagem e declaração de limites | Verificações determinísticas apenas de leitura; nenhuma reescrita silenciosa | Método adaptado de Localazy; nenhum script, API ou configuração Localazy foi importado. | Decidido |
+| Maiúsculas (Base XIX) | uso prudente da maiúscula; casos de maiúscula/minúscula da Base XIX | facultativos: disciplinas, logradouros, títulos de obras, hagiónimos | VOP/ACL, prontuário «Maiúsculas e minúsculas»; DGE, *Guia rápido*. | Verificado |
+| Vírgula | regras do prontuário da VOP | liberdade de emprego dentro das recomendações | VOP/ACL, prontuário «Vírgula». | Verificado |
+| Abreviaturas | ponto final, sobrescrito, plural com `s` ou duplicação | siglas não fazem plural; latinas sem itálico | VOP/ACL, «Abreviaturas». | Verificado |
+| Hífen (casos DGE) | regras sistematizadas do *Guia rápido* | casos não sistematizados: consultar o VOP | DGE, *Guia rápido para a aplicação da nova ortografia*. | Verificado |
 
 ## Fontes primárias e de referência consultadas
 
@@ -45,6 +49,10 @@ Folha de estilo baseada em evidências, adaptada do método Localazy: cada regra
 - Priberam, entradas de `infecioso`, `loiça`, `louça`, `setor`, `sector`, `forma` e `fôrma`: `https://dicionario.priberam.org/infecioso`, `https://dicionario.priberam.org/loi%C3%A7a`, `https://dicionario.priberam.org/lou%C3%A7a`, `https://dicionario.priberam.org/pt-pt/setor`, `https://dicionario.priberam.org/pt-pt/sector`, `https://dicionario.priberam.org/forma`, `https://dicionario.priberam.org/f%C3%B4rma`.
 - Infopédia, pesquisa de `loiça`, entradas de `sector` e `forma`, e Vocabulário Ortográfico: `https://www.infopedia.pt/dicionarios/pesquisa/loi%C3%A7a`, `https://www.infopedia.pt/dicionarios/lingua-portuguesa/sector`, `https://www.infopedia.pt/dicionarios/lingua-portuguesa/forma`, `https://www.infopedia.pt/vocabulos`.
 - Dicionário da Língua Portuguesa da Academia das Ciências de Lisboa: `https://dicionario.acad.pt/`.
+- VOP/ACL (Vocabulário Ortográfico da Língua Portuguesa, Academia das Ciências de Lisboa), prontuário «Maiúsculas e minúsculas» (Base XIX): `https://vocabulario.acad-ciencias.pt/index.php/ortografia/prontuario/maiusculas`.
+- VOP/ACL, prontuário «Vírgula»: `https://vocabulario.acad-ciencias.pt/index.php/ortografia/prontuario/virgula`.
+- VOP/ACL, «Abreviaturas»: `https://vocabulario.acad-ciencias.pt/index.php/geral/abreviaturas`.
+- DGE, *Guia rápido para a aplicação da nova ortografia*: `https://www.dge.mec.pt/sites/default/files/Curriculo/Acordo_Ortografico/documentos/guia_rapido_para_aplicacao_nova_ortografia_0.pdf`. **Limitação:** a camada de texto do PDF no sítio da DGE está corrompida (codificação de fonte inválida; três extratores e um conector web falharam); o conteúdo foi lido numa cópia do mesmo guia alojada em `http://moodle.aeob.edu.pt/pluginfile.php/765/mod_glossary/attachment/1/Guiarapidoacordoortografico.pdf` (16 páginas). Recomenda-se confirmação visual no PDF original da DGE.
 
 Nem todo o conteúdo das páginas foi extraído integralmente; quando a confirmação se limita a um resultado de pesquisa ou a uma entrada, a decisão correspondente está marcada como parcial ou **Not verified**. As fontes dos projetos importados e as licenças estão em `references/TERCEIROS.md`.
 

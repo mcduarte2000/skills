@@ -7,9 +7,10 @@ Aplicar estas convenções a texto corrente, interfaces e documentos, salvo indi
 - Escolher um sistema de aspas e mantê-lo: as aspas angulares **« »** são tradicionais na tipografia portuguesa; **" "** também são muito usadas, sobretudo em ambiente digital. Dentro de « » usar " " para citações aninhadas e vice-versa, com consistência.
 - Nos diálogos de ficção, usar travessão: «— Vens jantar? — perguntou a mãe.».
 - Não deixar espaço antes de `?`, `!`, `:`, `;` nem depois de uma abertura de parêntese ou aspas. Deixar um espaço depois dos sinais, quando o texto continua.
-- Numa enumeração simples, dispensar a vírgula antes de *e*; não a proibir quando for necessária para evitar ambiguidade ou separar elementos complexos.
+- Numa enumeração simples, dispensar a vírgula antes de *e*; não a proibir quando for necessária para evitar ambiguidade ou separar elementos complexos. Recomendam-se vírgulas quando as orações coordenadas têm sujeitos diferentes (fonte: VOP/ACL, prontuário «Vírgula»).
 - Ordenais abreviados e abreviaturas como *n.º*, *1.º* e *p. ex.* mantêm os pontos previstos na abreviação. As unidades do SI escrevem-se sem ponto final: *km*, *kg*, *g*.
 - Revisar títulos, notas, legendas, referências e linhas de «Fontes» com os mesmos critérios do corpo do texto.
+- **Vírgula (fonte: VOP/ACL, prontuário «Vírgula»):** o verbo e os seus complementos nunca se separam por vírgula; o gerúndio e o particípio independentes separam-se da oração seguinte por vírgula, mas o gerúndio dependente nunca é precedido de vírgula; o vocativo é sempre seguido de vírgula, mesmo a meio da frase; não usar vírgula antes de «que» restritivo, usando-a antes de «que» explicativo; «quem» com preposição (*a quem*, *em que*, *a que*) é precedido de vírgula; frases iniciadas por «mas» não levam vírgula a seguir; partículas como «aliás», «contudo», «enfim», «isto é», «pois», «por exemplo», «por favor», «porém», «talvez» e «todavia» separam-se por vírgulas.
 
 ## 2. Números
 
@@ -88,11 +89,27 @@ Rua Augusta, n.º 25, 3.º Esq.
 | S.A. | sociedade anónima | Sociedade anónima. |
 | IVA | Imposto sobre o Valor Acrescentado | Imposto. |
 | NIF / NIPC | número de identificação fiscal / número de identificação de pessoa coletiva | Identificação fiscal. |
+| cf. | confronte | Referência cruzada. |
+| ex. | exemplo | |
+| ibid. | ibidem | No mesmo lugar. |
+| id. | idem | O mesmo. |
+| op. cit. | opus citatum | Obra citada. |
+| et al. | et alli | E outros. |
+| vd. | vide | Ver, veja. |
+| V. | ver | Remissão. |
+| cap. | capítulo | |
+| art. | artigo | |
+| fig. | figura | |
+| vol. | volume | |
+| ed. | edição | |
+| a/c | ao cuidado de | Correspondência. |
+| N. B. | nota bene | Note bem. |
 
 Escrever a forma completa na primeira ocorrência quando a sigla possa ser desconhecida. Verificar a grafia oficial de organizações e nomes próprios; não inventar siglas.
 
 - **Forma das siglas:** maiúsculas e sem pontos (*CIP*, *PCP*); quando as letras não correspondem a todas as iniciais, só a inicial maiúscula (acrónimo: *Frelimo*, *Unicef*); a sigla não faz plural («as ONG», «os PALOP»); evitar siglas ambíguas com outras muito conhecidas.
 - **A sigla designa a instituição, não o titular do cargo:** «PR» designa a Presidência da República, não o Presidente; evitar «PM» — escrever «primeiro-ministro» por extenso.
+- **Abreviaturas (fonte: VOP/ACL, «Abreviaturas»):** terminam sempre em ponto final (*cf.*, *ex.*); podem levar letras finais em sobrescrito (*Dr.ª*, *n.º*); em sequências de palavras, deixar espaço entre as formas (*a. C.*, *p. f.*); o acento das iniciais mantém-se (*pág.*); em fim de frase, o ponto não se repete («… etc.», não «etc..»); o plural forma-se com **s** ou por duplicação da letra (*pág./págs.*, *A./AA.*) — ao contrário das siglas, que não fazem plural; abreviaturas latinas ou estrangeiras escrevem-se sem itálico (*etc.*, *vs.*).
 
 ## 7. Interfaces e títulos
 
@@ -118,5 +135,5 @@ Os exónimos e as grafias de topónimos estão em `references/ao90.md`. Não tra
 - **Citações:** transcrever literalmente entre aspas, cortando apenas repetições ou tiques orais irrelevantes; ideias genéricas vão em discurso indireto; usar «sic» com parcimónia e parênteses retos para inserções do autor; citação dentro de citação com plicas; a 1.ª pessoa só aparece em transcrição integral — em excerto integrado, usar discurso indireto («afirma que não se sentia mal», não «afirma que "não me sentia mal"»).
 - **Estrangeirismos e latinismos:** grafar entre aspas o estrangeirismo não aportuguesado e o latinismo («ex aequo»), preferindo o equivalente português quando exista; exceções consagradas dispensam aspas (*jazz*, *rock*, *pop*, *surf*).
 - **Precisão numérica:** evitar «cerca de» e «à volta de» — dar o valor exato ou um mínimo e máximo («mais de 980», não «cerca de mil»); acompanhar números distantes de um termo de comparação («o equivalente a 60 campos de futebol»).
-- **Pontuação:** nunca separar o sujeito do predicado por vírgula; depois de dois pontos, minúscula (exceto em discurso direto); reticências coladas à palavra; ponto de exclamação apenas em citação literal.
+- **Pontuação:** nunca separar o sujeito do predicado por vírgula (fonte: VOP/ACL, prontuário «Vírgula»); depois de dois pontos, minúscula (exceto em discurso direto); reticências coladas à palavra; ponto de exclamação apenas em citação literal.
 - **Frases e parágrafos:** uma ideia por frase; parágrafos curtos, com no máximo duas ou três informações.
