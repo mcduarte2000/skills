@@ -389,6 +389,8 @@ Distinguir pares frequentemente trocados: *eminente* / *iminente*; *concerto* / 
 | :--- | :--- | :--- |
 | `lanceis` (plural de `lancil`) | `lancis` | **Erro** — gralha evidente; Priberam, entrada de `lancil`: «Plural: lancis» (consultado em 2026-12-20). Exigir também consistência do plural em todo o texto. |
 | `continuar excludente` | `continuar a excluir` / `de exclusão` | **Aviso** — construção menos natural em pt-PT neutro; preferência editorial, não bloqueio. `excludente` como adjetivo é válido noutros contextos. |
+| `desmentiu firmemente` / `desmentiu categoricamente` | `negou` | **Aviso** — em noticiário, preferir «negar» a «desmentir» (conteúdos semânticos diferentes: negar contraria uma afirmação; desmentir pressupõe notícia anterior); intensificadores só em discurso direto. |
+| `recusou-se a comentar` | `escusou-se a comentar` | **Aviso** — «recusar» sugere que a fonte tinha obrigação de comentar; preferência editorial em texto jornalístico. |
 
 Plurais oscilantes a vigiar: `cônsul` → `cônsules`; `caráter` → `caracteres`/`carateres` (ambas admitidas — manter consistência, sem proibir variantes documentadas).
 

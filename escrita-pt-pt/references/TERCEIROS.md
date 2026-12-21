@@ -30,7 +30,8 @@ As fontes primárias e de referência consultadas em **2026-12-20 (UTC)** — DG
 
 ## Consultas conceptuais sem licença aberta reivindicada
 
-- **Livro de Estilo do Público** (`https://static.publico.pt/nos/livro_estilo/`), consultado em 2026-12-20: serviu apenas para identificar lacunas de estilo editorial (léxico judicial, muletas, pleonasmos, regências, neutralidade e atribuição). Nenhuma regra, excerto, lista ou tabela foi copiada literalmente; todos os enunciados do skill são reformulações originais. **Nenhuma licença aberta é reivindicada** sobre este material e a fonte não está registada como referência normativa em `decisoes-editoriais.md` (decisão do utilizador). Não foram consultados nem copiados conteúdos da Lusa ou de outros manuais de estilo.
+- **Livro de Estilo do Público** (`https://static.publico.pt/nos/livro_estilo/`), consultado em 2026-12-20: consulta conceptual para identificar lacunas de estilo editorial (léxico judicial, muletas, pleonasmos, regências, neutralidade e atribuição).
+- **Livro de Estilo da Lusa** (`https://www.lusa.pt/Files/lusamaterial/PDFs/LivroEstilo.pdf`, versão homologada em 2 de abril de 2019), consultado em 2026-12-21: consulta conceptual das «Técnicas de redação em agência» e das normas de escrita jornalística (clareza, estilo, referências temporais, nomes de obras e de meios de comunicação social, títulos nobiliárquicos, numerais, maiúsculas/minúsculas, siglas e acrónimos), para identificar lacunas e divergências face às regras da casa.
 - **Guia rápido da DGE** (detalhe em `decisoes-editoriais.md`): a tabela de 252 pares «forma nova/forma antiga» importada para `references/ao90.md` reproduz dados factuais (grafias de palavras) de um documento oficial da Direção-Geral da Educação; proveniência e limitações de leitura registadas em `decisoes-editoriais.md`.
 
 ## Licença MIT — European Portuguese Skill contributors
