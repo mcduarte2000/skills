@@ -34,7 +34,7 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 
 ### Agregadores e comparadores
 
-- **dealdar.pt** — verificar sempre, para promoções e preços adicionais.
+- **KuantoKusta** (`kuantokusta.pt`) e **dealdar.pt** — verificar sempre: comparam o preço de um produto em várias lojas de uma vez e apanham promoções; servem também para descobrir lojas não previstas.
 - Outras ferramentas de pesquisa e comparadores disponíveis (ex.: Google Shopping) como auxiliares.
 
 ### Site da marca
