@@ -1,6 +1,6 @@
 ---
 name: compras-portugal
-description: Carregar quando o utilizador pedir para encontrar o melhor preço, comparar preços ou decidir onde comprar um produto em Portugal. Cobre as Amazon europeias com envio para Portugal (incluindo a amazon.es, com Prime), lojas portuguesas (Fnac.pt, El Corte Inglés, Worten, Mauser), lojas locais em Lisboa, o dealdar.pt e, quando indicada a marca, o site oficial da marca. Devolve a descrição do produto com a página oficial e análises, e uma tabela comparativa de preços com links diretos e uma recomendação.
+description: Carregar quando o utilizador pedir para encontrar o melhor preço, comparar preços ou decidir onde comprar um produto em Portugal. Cobre as Amazon europeias com envio para Portugal (incluindo a amazon.es, com Prime), lojas portuguesas (Fnac.pt, El Corte Inglés, Worten, Rádio Popular, Darty, PCDIGA, Globaldata), lojas locais em Lisboa, o dealdar.pt e, quando indicada a marca, o site oficial da marca. Devolve a descrição do produto com a página oficial e análises, e uma tabela comparativa de preços com links diretos e uma recomendação.
 ---
 
 # Compras em Portugal: encontrar os melhores preços
@@ -16,16 +16,16 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 - **amazon.es** — o utilizador tem **Prime**: portes grátis e entrega rápida; verificar sempre em primeiro lugar.
 - **amazon.fr**, **amazon.de**, **amazon.it**, **amazon.nl**, **amazon.be**, **amazon.pl**, **amazon.se** — verificar quando o produto existir; comparar preço e portes para Portugal. **O Prime do utilizador só dá portes grátis na amazon.es**; nas restantes, apurar sempre o custo real dos portes para Portugal, sem presumir portes grátis.
 - Confirmar sempre se o artigo (e o vendedor *marketplace*) envia para Portugal; nem todos os artigos ou vendedores enviam.
+- **As páginas da Amazon bloqueiam a leitura automática (403, confirmado em 22/12/2026)** — não tentar abri-las diretamente; apurar os preços via `web_search` e rastreadores/agregadores que as citem ao vivo, e confirmar sempre o valor no checkout com morada portuguesa (a Amazon substitui o IVA local pelo PT de 23%).
 
 ### Lojas portuguesas
 
 - **Fnac.pt**
 - **El Corte Inglés** (`elcorteingles.pt`)
 - **Worten** (`worten.pt`)
-- **Mauser** (`mauser.pt`)
 - Em pesquisas de tecnologia e eletrónica, verificar sempre: **Rádio Popular** (`radiopopular.pt`) e **Darty** (`darty.pt`).
 - Em informática e componentes, verificar: **Globaldata** (`globaldata.pt`), **PCDIGA** (`pcdiga.com`; o `pcdiga.pt` redireciona para lá), **PCComponentes** (`pccomponentes.pt`) e **Chip7** (`chip7.pt`).
-- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: Decathlon para desporto).
+- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: Decathlon para desporto; **Mauser**, `mauser.pt` — catálogo limitado: em três pesquisas de 22/12/2026 (Garmin, Amazfit, iPhone) nunca teve os produtos; verificar só quando for plausível ter o artigo).
 - Usar sempre a versão portuguesa do site de cada loja (ex.: `decathlon.pt`, nunca `decathlon.es`); sites de outros países servem apenas como referência de mercado.
 
 ### Lojas locais em Lisboa
@@ -34,8 +34,9 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 
 ### Agregadores e comparadores
 
-- **KuantoKusta** (`kuantokusta.pt`) e **dealdar.pt** — verificar sempre: comparam o preço de um produto em várias lojas de uma vez e apanham promoções; servem também para descobrir lojas não previstas.
-- Outras ferramentas de pesquisa e comparadores disponíveis (ex.: Google Shopping) como auxiliares.
+- **dealdar.pt** — verificar sempre: compara o preço de um produto em várias lojas de uma vez e apanha promoções; serve também para descobrir lojas não previstas (abre ao vivo).
+- **KuantoKusta** (`kuantokusta.pt`) — **retirado da verificação: bloqueia leitores automáticos (403, confirmado em 22/12/2026; o blog também)**. Não tentar leitura ao vivo; se um snippet indexado aparecer («desde X €»), tratá-lo sempre como «Não verificado», sem gastar tempo a abri-lo.
+- Outras ferramentas de pesquisa e comparadores como auxiliares — exceto **Google Shopping** (`tbm=shop`), que bloqueia leitores automáticos (confirmado em 22/12/2026); não tentar.
 
 ### Site da marca
 
@@ -93,7 +94,7 @@ Preferir fontes com testes independentes e métodos divulgados; evitar sítios d
 ### Portugal
 
 - **DECO PROteste** (deco.proteste.pt) — associação portuguesa de consumidores; testes de laboratório independentes (compra os produtos que testa) e selos «Escolha Acertada»/«Melhor do Teste»; conteúdo maioritariamente por assinatura.
-- **ZWAME** (portal.zwame.pt) e **Pplware** (pplware.sapo.pt) — as maiores referências de análise de tecnologia em português, com secções dedicadas a análises.
+- **ZWAME** (portal.zwame.pt) e **Pplware** (pplware.sapo.pt) — as maiores referências de análise de tecnologia em português, com secções dedicadas a análises. Nota: a pesquisa interna da ZWAME bloqueia leitores automáticos — localizar os artigos via `web_search`.
 - **4gnews** (4gnews.pt) — tecnologia em português; análises e primeiras impressões.
 
 ### Organizações de consumidores europeias (testes comparativos rigorosos)
