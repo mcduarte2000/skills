@@ -15,7 +15,6 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 
 - **amazon.es** — o utilizador tem **Prime**: portes grátis e entrega rápida; verificar sempre em primeiro lugar.
 - **amazon.fr**, **amazon.de**, **amazon.it**, **amazon.nl**, **amazon.be**, **amazon.pl**, **amazon.se** — verificar quando o produto existir; comparar preço e portes para Portugal. **O Prime do utilizador só dá portes grátis na amazon.es**; nas restantes, apurar sempre o custo real dos portes para Portugal, sem presumir portes grátis.
-- **amazon.co.uk** — excluída por decisão do utilizador (fora da UE, com alfândega e IVA de importação); não verificar salvo pedido explícito.
 - Confirmar sempre se o artigo (e o vendedor *marketplace*) envia para Portugal; nem todos os artigos ou vendedores enviam.
 
 ### Lojas portuguesas
@@ -24,7 +23,8 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 - **El Corte Inglés** (`elcorteingles.pt`)
 - **Worten** (`worten.pt`)
 - **Mauser** (`mauser.pt`)
-- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: Rádio Popular para eletrónica, PCDIGA para informática, Decathlon para desporto).
+- Em pesquisas de tecnologia e eletrónica, verificar sempre: **Rádio Popular** (`radiopopular.pt`) e **Darty** (`darty.pt`).
+- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: PCDIGA para informática, Decathlon para desporto).
 - Usar sempre a versão portuguesa do site de cada loja (ex.: `decathlon.pt`, nunca `decathlon.es`); sites de outros países servem apenas como referência de mercado.
 
 ### Lojas locais em Lisboa
