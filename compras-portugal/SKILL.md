@@ -57,6 +57,13 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 6. **Registar sempre o URL da página do produto em cada loja verificada** — é preciso para a hiperligação no nome da loja, na tabela.
 7. Quando um sítio não for legível ao vivo, tentar fontes alternativas (páginas indexadas, versões noutros países, cobertura de imprensa/deals) antes de marcar «Não verificado»; registar o que foi tentado.
 
+## Scripts de apoio
+
+Dois scripts acompanham este skill (na pasta `scripts/`; executar com `python3`, sem dependências externas):
+
+- **`scripts/extrair_preco.py URL...`** — extrai nome, preço, moeda e disponibilidade de páginas de produto a partir de dados estruturados (JSON-LD e *meta tags*). Sítios que respondam 403 devolvem `"blocked": true`: aplicar a regra de escalação acima antes de marcar **Não verificado**. Não contorna proteções anti-bot.
+- **`scripts/tabela_precos.py dados.json`** — monta a tabela comparativa final: converte moedas com as taxas de referência diárias do BCE (taxa e data ficam registadas na tabela), calcula totais, ordena por total crescente e assinala linhas **Não verificado**. Construir o JSON com os valores recolhidos (nunca inventados) e usar a saída como tabela da resposta, sem recalcular nem reordenar à mão.
+
 ## Apresentação: antes da tabela (produto e contexto)
 
 Sempre que possível, abrir a resposta com:
@@ -77,6 +84,7 @@ Apresentar os resultados numa tabela com, no mínimo, estas colunas:
 - Ordenar por total crescente.
 - **Notas**: Prime, vendedor *marketplace*, garantia em Portugal, stock, diferenças de edição/configuração.
 - Incluir no fim a data de consulta e a identificação exata do produto comparado (marca, modelo, edição).
+- Com vários valores recolhidos, gerar a tabela com `scripts/tabela_precos.py` e usar a saída tal como está (totais, câmbios e ordenação determinísticos).
 
 ## Análises e comparativos: fontes reconhecidas
 
