@@ -24,7 +24,8 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 - **Worten** (`worten.pt`)
 - **Mauser** (`mauser.pt`)
 - Em pesquisas de tecnologia e eletrónica, verificar sempre: **Rádio Popular** (`radiopopular.pt`) e **Darty** (`darty.pt`).
-- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: PCDIGA para informática, Decathlon para desporto).
+- Em informática e componentes, verificar: **Globaldata** (`globaldata.pt`), **PCDIGA** (`pcdiga.com`; o `pcdiga.pt` redireciona para lá), **PCComponentes** (`pccomponentes.pt`) e **Chip7** (`chip7.pt`).
+- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: Decathlon para desporto).
 - Usar sempre a versão portuguesa do site de cada loja (ex.: `decathlon.pt`, nunca `decathlon.es`); sites de outros países servem apenas como referência de mercado.
 
 ### Lojas locais em Lisboa
