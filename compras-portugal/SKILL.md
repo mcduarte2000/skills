@@ -14,9 +14,9 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 ### Amazon europeias com envio para Portugal
 
 - **amazon.es** — o utilizador tem **Prime**: portes grátis e entrega rápida; verificar sempre em primeiro lugar.
-- **amazon.fr**, **amazon.de**, **amazon.it**, **amazon.nl**, **amazon.be**, **amazon.pl**, **amazon.se** — verificar quando o produto existir; comparar preço e portes para Portugal. **O Prime do utilizador só dá portes grátis na amazon.es**; nas restantes, apurar sempre o custo real dos portes para Portugal, sem presumir portes grátis.
+- **amazon.fr**, **amazon.de**, **amazon.it**, **amazon.nl**, **amazon.be**, **amazon.pl**, **amazon.se** — verificar quando o produto existir; comparar preço e portes para Portugal. **O Prime em Portugal só dá portes grátis na amazon.es**; nas restantes, apurar sempre o custo real dos portes para Portugal, sem presumir portes grátis.
 - Confirmar sempre se o artigo (e o vendedor *marketplace*) envia para Portugal; nem todos os artigos ou vendedores enviam.
-- **As páginas da Amazon bloqueiam a leitura automática (403, confirmado em 22/12/2026)** — não tentar abri-las diretamente; apurar os preços via `web_search` e rastreadores/agregadores que as citem ao vivo, e confirmar sempre o valor no checkout com morada portuguesa (a Amazon substitui o IVA local pelo PT de 23%).
+- **As páginas da Amazon bloqueiam a leitura automática (403)** — não tentar abri-las diretamente; apurar os preços via `web_search` e rastreadores/agregadores que as citem ao vivo, e confirmar sempre o valor no checkout com morada portuguesa (a Amazon substitui o IVA local pelo PT de 23%).
 
 ### Lojas portuguesas
 
@@ -24,9 +24,9 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 - **El Corte Inglés** (`elcorteingles.pt`)
 - **Worten** (`worten.pt`)
 - Em pesquisas de tecnologia e eletrónica, verificar sempre: **Rádio Popular** (`radiopopular.pt`) e **Darty** (`darty.pt`).
-- Em informática e componentes, verificar: **Globaldata** (`globaldata.pt`), **PCDIGA** (`pcdiga.com`; o `pcdiga.pt` redireciona para lá), **PCComponentes** (`pccomponentes.pt`) e **Chip7** (`chip7.pt`).
-- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: Decathlon para desporto; **Mauser**, `mauser.pt` — catálogo limitado: em três pesquisas de 22/12/2026 (Garmin, Amazfit, iPhone) nunca teve os produtos; verificar só quando for plausível ter o artigo).
-- Usar sempre a versão portuguesa do site de cada loja (ex.: `decathlon.pt`, nunca `decathlon.es`); sites de outros países servem apenas como referência de mercado.
+- Em informática e componentes, verificar: **Globaldata** (`globaldata.pt`), **PCDIGA** (`pcdiga.com`), **PCComponentes** (`pccomponentes.pt`) e **Chip7** (`chip7.pt`).
+- Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: Decathlon para desporto; **Mauser**, `mauser.pt` — catálogo limitado: verificar quando for plausível ter o artigo).
+- Usar sempre a versão portuguesa do site de cada loja (ex.: `decathlon.pt`, nunca `decathlon.es`);
 
 ### Lojas locais em Lisboa
 
@@ -35,8 +35,8 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 ### Agregadores e comparadores
 
 - **dealdar.pt** — verificar sempre: compara o preço de um produto em várias lojas de uma vez e apanha promoções; serve também para descobrir lojas não previstas (abre ao vivo).
-- **KuantoKusta** (`kuantokusta.pt`) — **retirado da verificação: bloqueia leitores automáticos (403, confirmado em 22/12/2026; o blog também)**. Não tentar leitura ao vivo; se um snippet indexado aparecer («desde X €»), tratá-lo sempre como «Não verificado», sem gastar tempo a abri-lo.
-- Outras ferramentas de pesquisa e comparadores como auxiliares — exceto **Google Shopping** (`tbm=shop`), que bloqueia leitores automáticos (confirmado em 22/12/2026); não tentar.
+- **KuantoKusta** (`kuantokusta.pt`) — bloqueia leitores automáticos (403. Não tentar leitura ao vivo; se um snippet indexado aparecer («desde X €»), tratá-lo sempre como «Não verificado», sem gastar tempo a abri-lo.
+- Outras ferramentas de pesquisa e comparadores como auxiliares — exceto **Google Shopping** (`tbm=shop`), que bloqueia leitores automáticos não tentar.
 
 ### Site da marca
 
