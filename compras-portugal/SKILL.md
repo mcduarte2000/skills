@@ -26,7 +26,7 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 - Em pesquisas de tecnologia e eletrónica, verificar sempre: **Rádio Popular** (`radiopopular.pt`) e **Darty** (`darty.pt`).
 - Em informática e componentes, verificar: **Globaldata** (`globaldata.pt`), **PCDIGA** (`pcdiga.com`), **PCComponentes** (`pccomponentes.pt`) e **Chip7** (`chip7.pt`).
 - Outras lojas portuguesas relevantes para a categoria, quando aplicável (ex.: Decathlon para desporto; **Mauser**, `mauser.pt` — catálogo limitado: verificar quando for plausível ter o artigo).
-- Usar sempre a versão portuguesa do site de cada loja (ex.: `decathlon.pt`, nunca `decathlon.es`);
+- Usar sempre a versão portuguesa do site de cada loja (ex.: `decathlon.pt`, nunca `decathlon.es`).
 
 ### Lojas locais em Lisboa
 
@@ -35,8 +35,8 @@ Pesquisar **sempre** nas lojas seguintes, salvo pedido em contrário:
 ### Agregadores e comparadores
 
 - **dealdar.pt** — verificar sempre: compara o preço de um produto em várias lojas de uma vez e apanha promoções; serve também para descobrir lojas não previstas (abre ao vivo).
-- **KuantoKusta** (`kuantokusta.pt`) — bloqueia leitores automáticos (403. Não tentar leitura ao vivo; se um snippet indexado aparecer («desde X €»), tratá-lo sempre como «Não verificado», sem gastar tempo a abri-lo.
-- Outras ferramentas de pesquisa e comparadores como auxiliares — exceto **Google Shopping** (`tbm=shop`), que bloqueia leitores automáticos não tentar.
+- **KuantoKusta** (`kuantokusta.pt`) — bloqueia leitores automáticos (403). Não tentar leitura ao vivo; se um snippet indexado aparecer («desde X €»), tratá-lo sempre como «Não verificado», sem gastar tempo a abri-lo.
+- Outras ferramentas de pesquisa e comparadores como auxiliares — exceto **Google Shopping** (`tbm=shop`), que bloqueia leitores automáticos; não tentar.
 
 ### Site da marca
 
